@@ -2,3 +2,4 @@
 .env
 smart-deals-28420-firebase-adminsdk.json
 node_modules
+.vercel
